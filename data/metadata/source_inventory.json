@@ -1,0 +1,146 @@
+{
+  "project": "Indonesia Insights",
+  "last_updated": "2026-12-30",
+  "sources": [
+    {
+      "source_id": "BPS_GRDP_GROWTH_2025",
+      "dataset_title": "Growth Rate of Gross Regional Domestic Product at 2010 Constant Market Prices by Province (percent), 2025",
+      "filename": "Growth Rate of Gross Regional Domestic Product at 2010 Constant Market Prices\u00a0 by Province (percent), 2025.csv",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "source_url": "https://www.bps.go.id/",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "layout_type": "single_header_with_footnotes",
+      "geographic_level": "38 Provinces (no national total row)",
+      "year": 2025,
+      "reference_period": "Annual 2025 (preliminary / **)",
+      "indicators": [
+        {
+          "indicator_code": "GRDP_GROWTH_ADHK",
+          "indicator_name": "GRDP Growth Rate (2010 Constant Prices)",
+          "unit": "Percent (%)",
+          "notes": "Values carry ' (**)' preliminary marker in raw CSV; negative growth is valid (e.g., Papua Tengah -21.8%)."
+        }
+      ],
+      "quirks": [
+        "Filename contains a non-breaking space (U+00A0) before 'by Province'.",
+        "All numeric values end with ' (**)'.",
+        "Bottom 5 rows contain blank separator and 'Keterangan' footnotes.",
+        "No INDONESIA national aggregate row."
+      ]
+    },
+    {
+      "source_id": "BPS_POVERTY_P0_2025",
+      "dataset_title": "Percentage of Poor Population (P0) by Province and Area, 2025",
+      "filename": "Percentage of Poor Population (P0) by Province and Area, 2025.csv",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "source_url": "https://www.bps.go.id/",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "layout_type": "multi_header_no_footnotes",
+      "geographic_level": "38 Provinces + INDONESIA national row",
+      "year": 2025,
+      "reference_period": "Semester 1 (March 2025) & Semester 2 (September 2025)",
+      "indicators": [
+        {
+          "indicator_code": "POVERTY_RATE_TOTAL",
+          "indicator_name": "Poverty Rate (P0) - Total",
+          "unit": "Percent (%)",
+          "notes": "Observed for Semester 1 (March) and Semester 2 (September); Annually is '-'."
+        },
+        {
+          "indicator_code": "POVERTY_RATE_URBAN",
+          "indicator_name": "Poverty Rate (P0) - Urban Area",
+          "unit": "Percent (%)",
+          "notes": "Observed for Semester 1 (March) and Semester 2 (September)."
+        },
+        {
+          "indicator_code": "POVERTY_RATE_RURAL",
+          "indicator_name": "Poverty Rate (P0) - Rural Area",
+          "unit": "Percent (%)",
+          "notes": "DKI Jakarta is '-' (not applicable / 100% urban)."
+        }
+      ],
+      "quirks": [
+        "5-row hierarchical header.",
+        "Province names are UPPERCASE and abbreviated (KEP. BANGKA BELITUNG, KEP. RIAU).",
+        "Missing or not-applicable values are represented as '-'."
+      ]
+    },
+    {
+      "source_id": "BPS_POPULATION_2025",
+      "dataset_title": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2025",
+      "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2025.csv",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "source_url": "https://www.bps.go.id/",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "layout_type": "single_header_with_footnotes",
+      "geographic_level": "38 Provinces + Indonesia national row",
+      "year": 2025,
+      "reference_period": "Mid-year (June 2025), 2020-2050 Census Projection",
+      "indicators": [
+        {
+          "indicator_code": "POPULATION_THOUSAND",
+          "indicator_name": "Population (Mid-year Projection)",
+          "unit": "Thousand People",
+          "notes": "Indonesia Population Projection 2020-2050 based on Population Census 2020 (June 2025)."
+        },
+        {
+          "indicator_code": "POPULATION_GROWTH_RATE",
+          "indicator_name": "Population Growth Rate (2020-2025)",
+          "unit": "Percent (%)",
+          "notes": "Annualized growth from Sept 2020 to June 2025."
+        },
+        {
+          "indicator_code": "POPULATION_SHARE_PCT",
+          "indicator_name": "Percentage of Total Population",
+          "unit": "Percent (%)",
+          "notes": "Share of national population."
+        },
+        {
+          "indicator_code": "POPULATION_DENSITY",
+          "indicator_name": "Population Density",
+          "unit": "People per sq.km (Km2)",
+          "notes": "Area based on Ministerial Decree No. 100.1.1-6117 (2022)."
+        },
+        {
+          "indicator_code": "POPULATION_SEX_RATIO",
+          "indicator_name": "Population Sex Ratio",
+          "unit": "Males per 100 Females",
+          "notes": "Ratio of male to female population."
+        }
+      ],
+      "quirks": [
+        "Bottom 6 rows contain blank separator and 'Keterangan' footnotes.",
+        "Includes 'Indonesia' national summary row."
+      ]
+    },
+    {
+      "source_id": "BPS_UNEMPLOYMENT_TPT_2025",
+      "dataset_title": "Unemployment Rate by Province, 2025",
+      "filename": "Unemployment Rate by Province, 2025.csv",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "source_url": "https://www.bps.go.id/",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "layout_type": "multi_header_no_footnotes",
+      "geographic_level": "38 Provinces + INDONESIA national row",
+      "year": 2025,
+      "reference_period": "February 2025 & August 2025 (SAKERNAS)",
+      "indicators": [
+        {
+          "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+          "indicator_name": "Open Unemployment Rate (TPT)",
+          "unit": "Percent (%)",
+          "notes": "Observed for February and August; Yearly column is '-'."
+        }
+      ],
+      "quirks": [
+        "4-row hierarchical header.",
+        "Province names are UPPERCASE and abbreviated (KEP. BANGKA BELITUNG, KEP. RIAU).",
+        "Missing values are represented as '-'."
+      ]
+    }
+  ]
+}
