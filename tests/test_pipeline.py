@@ -1,10 +1,12 @@
 """Automated tests for the Indonesia Insights ETL pipeline."""
 
+import json
 import sqlite3
 from pathlib import Path
 import pandas as pd
 import pytest
 
+from pipeline.export import export_dashboard_json
 from pipeline.extract import extract_all
 from pipeline.main import run_pipeline
 from pipeline.metadata import resolve_province_code
@@ -91,3 +93,30 @@ def test_end_to_end_pipeline_idempotent(tmp_path: Path):
         ).fetchall()
         assert len(dki_rural) == 2
         assert all(val is None and status == "not_applicable" for val, status in dki_rural)
+
+
+def test_export_json_valid_and_preserves_nulls(tmp_path: Path):
+    db_path = tmp_path / "test.db"
+    processed_dir = tmp_path / "processed"
+    out_dir = tmp_path / "json"
+
+    run_pipeline(processed_dir=processed_dir, db_path=db_path)
+    paths = export_dashboard_json(
+        db_path=db_path,
+        out_dir=out_dir,
+        validation_report_path=processed_dir / "validation_report.json",
+    )
+
+    meta = json.loads(paths["metadata"].read_text(encoding="utf-8"))
+    obs = json.loads(paths["observations"].read_text(encoding="utf-8"))
+
+    assert len(meta["provinces"]) == 39
+    assert len(meta["indicators"]) == 10
+    assert len(obs["observations"]) == 545
+
+    dki_rural = [
+        o for o in obs["observations"]
+        if o["province_code"] == "31" and o["indicator_code"] == "POVERTY_RATE_RURAL"
+    ]
+    assert len(dki_rural) == 2
+    assert all(o["value"] is None and o["status"] == "not_applicable" for o in dki_rural)

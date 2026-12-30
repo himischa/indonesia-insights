@@ -1,0 +1,634 @@
+{
+  "provinces": [
+    {
+      "province_code": "00",
+      "province_name": "Indonesia",
+      "island_group": "National",
+      "is_national": 1,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "11",
+      "province_name": "Aceh",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "12",
+      "province_name": "Sumatera Utara",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "13",
+      "province_name": "Sumatera Barat",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "14",
+      "province_name": "Riau",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "15",
+      "province_name": "Jambi",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "16",
+      "province_name": "Sumatera Selatan",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "17",
+      "province_name": "Bengkulu",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "18",
+      "province_name": "Lampung",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "19",
+      "province_name": "Kepulauan Bangka Belitung",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": 2000,
+      "valid_to": null
+    },
+    {
+      "province_code": "21",
+      "province_name": "Kepulauan Riau",
+      "island_group": "Sumatra",
+      "is_national": 0,
+      "valid_from": 2002,
+      "valid_to": null
+    },
+    {
+      "province_code": "31",
+      "province_name": "DKI Jakarta",
+      "island_group": "Java",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "32",
+      "province_name": "Jawa Barat",
+      "island_group": "Java",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "33",
+      "province_name": "Jawa Tengah",
+      "island_group": "Java",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "34",
+      "province_name": "DI Yogyakarta",
+      "island_group": "Java",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "35",
+      "province_name": "Jawa Timur",
+      "island_group": "Java",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "36",
+      "province_name": "Banten",
+      "island_group": "Java",
+      "is_national": 0,
+      "valid_from": 2000,
+      "valid_to": null
+    },
+    {
+      "province_code": "51",
+      "province_name": "Bali",
+      "island_group": "Bali and Nusa Tenggara",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "52",
+      "province_name": "Nusa Tenggara Barat",
+      "island_group": "Bali and Nusa Tenggara",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "53",
+      "province_name": "Nusa Tenggara Timur",
+      "island_group": "Bali and Nusa Tenggara",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "61",
+      "province_name": "Kalimantan Barat",
+      "island_group": "Kalimantan",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "62",
+      "province_name": "Kalimantan Tengah",
+      "island_group": "Kalimantan",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "63",
+      "province_name": "Kalimantan Selatan",
+      "island_group": "Kalimantan",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "64",
+      "province_name": "Kalimantan Timur",
+      "island_group": "Kalimantan",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "65",
+      "province_name": "Kalimantan Utara",
+      "island_group": "Kalimantan",
+      "is_national": 0,
+      "valid_from": 2012,
+      "valid_to": null
+    },
+    {
+      "province_code": "71",
+      "province_name": "Sulawesi Utara",
+      "island_group": "Sulawesi",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "72",
+      "province_name": "Sulawesi Tengah",
+      "island_group": "Sulawesi",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "73",
+      "province_name": "Sulawesi Selatan",
+      "island_group": "Sulawesi",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "74",
+      "province_name": "Sulawesi Tenggara",
+      "island_group": "Sulawesi",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "75",
+      "province_name": "Gorontalo",
+      "island_group": "Sulawesi",
+      "is_national": 0,
+      "valid_from": 2000,
+      "valid_to": null
+    },
+    {
+      "province_code": "76",
+      "province_name": "Sulawesi Barat",
+      "island_group": "Sulawesi",
+      "is_national": 0,
+      "valid_from": 2004,
+      "valid_to": null
+    },
+    {
+      "province_code": "81",
+      "province_name": "Maluku",
+      "island_group": "Maluku",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "82",
+      "province_name": "Maluku Utara",
+      "island_group": "Maluku",
+      "is_national": 0,
+      "valid_from": 1999,
+      "valid_to": null
+    },
+    {
+      "province_code": "91",
+      "province_name": "Papua",
+      "island_group": "Papua",
+      "is_national": 0,
+      "valid_from": null,
+      "valid_to": null
+    },
+    {
+      "province_code": "92",
+      "province_name": "Papua Barat",
+      "island_group": "Papua",
+      "is_national": 0,
+      "valid_from": 1999,
+      "valid_to": null
+    },
+    {
+      "province_code": "93",
+      "province_name": "Papua Selatan",
+      "island_group": "Papua",
+      "is_national": 0,
+      "valid_from": 2022,
+      "valid_to": null
+    },
+    {
+      "province_code": "94",
+      "province_name": "Papua Tengah",
+      "island_group": "Papua",
+      "is_national": 0,
+      "valid_from": 2022,
+      "valid_to": null
+    },
+    {
+      "province_code": "95",
+      "province_name": "Papua Pegunungan",
+      "island_group": "Papua",
+      "is_national": 0,
+      "valid_from": 2022,
+      "valid_to": null
+    },
+    {
+      "province_code": "96",
+      "province_name": "Papua Barat Daya",
+      "island_group": "Papua",
+      "is_national": 0,
+      "valid_from": 2022,
+      "valid_to": null
+    }
+  ],
+  "indicators": [
+    {
+      "indicator_code": "GRDP_GROWTH_ADHK",
+      "indicator_name": "GRDP Growth Rate (2010 Constant Prices)",
+      "unit": "Percent (%)",
+      "frequency": "Annual",
+      "definition": "Annual percentage growth rate of Gross Regional Domestic Product at 2010 constant market prices.",
+      "calculation_notes": "2025 values are preliminary (**). Negative values represent economic contraction."
+    },
+    {
+      "indicator_code": "POPULATION_DENSITY",
+      "indicator_name": "Population Density",
+      "unit": "People per sq.km",
+      "frequency": "Annual",
+      "definition": "Number of residents per square kilometer of provincial land area.",
+      "calculation_notes": "Land area based on Ministerial Decree No. 100.1.1-6117 (9 November 2022)."
+    },
+    {
+      "indicator_code": "POPULATION_GROWTH_RATE",
+      "indicator_name": "Population Growth Rate (2020-2025)",
+      "unit": "Percent (%)",
+      "frequency": "Multi-year",
+      "definition": "Annualized population growth rate comparing September 2020 to June 2025.",
+      "calculation_notes": "2020 baseline summed from forming regencies/municipalities for split provinces."
+    },
+    {
+      "indicator_code": "POPULATION_SEX_RATIO",
+      "indicator_name": "Population Sex Ratio",
+      "unit": "Males per 100 Females",
+      "frequency": "Annual",
+      "definition": "Number of males per 100 females in the projected mid-year population.",
+      "calculation_notes": "Values above 100 indicate more males than females."
+    },
+    {
+      "indicator_code": "POPULATION_SHARE_PCT",
+      "indicator_name": "Share of National Population",
+      "unit": "Percent (%)",
+      "frequency": "Annual",
+      "definition": "Province share of Indonesia's total projected mid-year population.",
+      "calculation_notes": "Sums to 100% across all 38 provinces."
+    },
+    {
+      "indicator_code": "POPULATION_THOUSAND",
+      "indicator_name": "Population (Mid-year Projection)",
+      "unit": "Thousand People",
+      "frequency": "Annual",
+      "definition": "Projected mid-year (June) population based on the 2020 Population Census.",
+      "calculation_notes": "Indonesia Population Projection 2020-2050."
+    },
+    {
+      "indicator_code": "POVERTY_RATE_RURAL",
+      "indicator_name": "Poverty Rate (P0) - Rural Area",
+      "unit": "Percent (%)",
+      "frequency": "Biannual",
+      "definition": "Percentage of rural population living below the official rural poverty line.",
+      "calculation_notes": "Not applicable for DKI Jakarta (100% urban)."
+    },
+    {
+      "indicator_code": "POVERTY_RATE_TOTAL",
+      "indicator_name": "Poverty Rate (P0) - Total",
+      "unit": "Percent (%)",
+      "frequency": "Biannual",
+      "definition": "Percentage of population living below the official poverty line (urban + rural combined).",
+      "calculation_notes": "Published biannually in Semester 1 (March) and Semester 2 (September)."
+    },
+    {
+      "indicator_code": "POVERTY_RATE_URBAN",
+      "indicator_name": "Poverty Rate (P0) - Urban Area",
+      "unit": "Percent (%)",
+      "frequency": "Biannual",
+      "definition": "Percentage of urban population living below the official urban poverty line.",
+      "calculation_notes": "Published biannually in Semester 1 (March) and Semester 2 (September)."
+    },
+    {
+      "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+      "indicator_name": "Open Unemployment Rate (TPT)",
+      "unit": "Percent (%)",
+      "frequency": "Biannual",
+      "definition": "Percentage of the labor force that is unemployed and actively seeking or available for work.",
+      "calculation_notes": "Published biannually in February and August (SAKERNAS)."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "BPS_GRDP_GROWTH_2025",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "dataset_title": "Growth Rate of Gross Regional Domestic Product at 2010 Constant Market Prices by Province (percent), 2025",
+      "source_url": "https://www.bps.go.id/",
+      "download_date": "2026-12-30",
+      "reference_period": "Annual 2025 (preliminary / **)",
+      "notes": "Filename contains a non-breaking space (U+00A0) before 'by Province'.; All numeric values end with ' (**)'.; Bottom 5 rows contain blank separator and 'Keterangan' footnotes.; No INDONESIA national aggregate row."
+    },
+    {
+      "source_id": "BPS_POPULATION_2025",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "dataset_title": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2025",
+      "source_url": "https://www.bps.go.id/",
+      "download_date": "2026-12-30",
+      "reference_period": "Mid-year (June 2025), 2020-2050 Census Projection",
+      "notes": "Bottom 6 rows contain blank separator and 'Keterangan' footnotes.; Includes 'Indonesia' national summary row."
+    },
+    {
+      "source_id": "BPS_POVERTY_P0_2025",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "dataset_title": "Percentage of Poor Population (P0) by Province and Area, 2025",
+      "source_url": "https://www.bps.go.id/",
+      "download_date": "2026-12-30",
+      "reference_period": "Semester 1 (March 2025) & Semester 2 (September 2025)",
+      "notes": "5-row hierarchical header.; Province names are UPPERCASE and abbreviated (KEP. BANGKA BELITUNG, KEP. RIAU).; Missing or not-applicable values are represented as '-'."
+    },
+    {
+      "source_id": "BPS_UNEMPLOYMENT_TPT_2025",
+      "organization": "Badan Pusat Statistik (BPS)",
+      "dataset_title": "Unemployment Rate by Province, 2025",
+      "source_url": "https://www.bps.go.id/",
+      "download_date": "2026-12-30",
+      "reference_period": "February 2025 & August 2025 (SAKERNAS)",
+      "notes": "4-row hierarchical header.; Province names are UPPERCASE and abbreviated (KEP. BANGKA BELITUNG, KEP. RIAU).; Missing values are represented as '-'."
+    }
+  ],
+  "available_periods": [
+    {
+      "indicator_code": "GRDP_GROWTH_ADHK",
+      "year": 2025,
+      "reference_period": "Annual"
+    },
+    {
+      "indicator_code": "POPULATION_DENSITY",
+      "year": 2025,
+      "reference_period": "June"
+    },
+    {
+      "indicator_code": "POPULATION_GROWTH_RATE",
+      "year": 2025,
+      "reference_period": "June"
+    },
+    {
+      "indicator_code": "POPULATION_SEX_RATIO",
+      "year": 2025,
+      "reference_period": "June"
+    },
+    {
+      "indicator_code": "POPULATION_SHARE_PCT",
+      "year": 2025,
+      "reference_period": "June"
+    },
+    {
+      "indicator_code": "POPULATION_THOUSAND",
+      "year": 2025,
+      "reference_period": "June"
+    },
+    {
+      "indicator_code": "POVERTY_RATE_RURAL",
+      "year": 2025,
+      "reference_period": "March"
+    },
+    {
+      "indicator_code": "POVERTY_RATE_RURAL",
+      "year": 2025,
+      "reference_period": "September"
+    },
+    {
+      "indicator_code": "POVERTY_RATE_TOTAL",
+      "year": 2025,
+      "reference_period": "March"
+    },
+    {
+      "indicator_code": "POVERTY_RATE_TOTAL",
+      "year": 2025,
+      "reference_period": "September"
+    },
+    {
+      "indicator_code": "POVERTY_RATE_URBAN",
+      "year": 2025,
+      "reference_period": "March"
+    },
+    {
+      "indicator_code": "POVERTY_RATE_URBAN",
+      "year": 2025,
+      "reference_period": "September"
+    },
+    {
+      "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+      "year": 2025,
+      "reference_period": "August"
+    },
+    {
+      "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+      "year": 2025,
+      "reference_period": "February"
+    }
+  ],
+  "validation_summary": {
+    "total_rows": 545,
+    "numeric_rows": 543,
+    "null_rows": 2,
+    "error_count": 0,
+    "warning_count": 2,
+    "errors": [],
+    "warnings": [
+      "POVERTY_RATE_RURAL (2025 March): 37/38 provinces have numeric values",
+      "POVERTY_RATE_RURAL (2025 September): 37/38 provinces have numeric values"
+    ],
+    "coverage": [
+      {
+        "indicator_code": "GRDP_GROWTH_ADHK",
+        "year": 2025,
+        "reference_period": "Annual",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POPULATION_DENSITY",
+        "year": 2025,
+        "reference_period": "June",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POPULATION_GROWTH_RATE",
+        "year": 2025,
+        "reference_period": "June",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POPULATION_SEX_RATIO",
+        "year": 2025,
+        "reference_period": "June",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POPULATION_SHARE_PCT",
+        "year": 2025,
+        "reference_period": "June",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POPULATION_THOUSAND",
+        "year": 2025,
+        "reference_period": "June",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POVERTY_RATE_RURAL",
+        "year": 2025,
+        "reference_period": "March",
+        "total_province_rows": 38,
+        "non_null_provinces": 37,
+        "missing_or_na": 1
+      },
+      {
+        "indicator_code": "POVERTY_RATE_RURAL",
+        "year": 2025,
+        "reference_period": "September",
+        "total_province_rows": 38,
+        "non_null_provinces": 37,
+        "missing_or_na": 1
+      },
+      {
+        "indicator_code": "POVERTY_RATE_TOTAL",
+        "year": 2025,
+        "reference_period": "March",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POVERTY_RATE_TOTAL",
+        "year": 2025,
+        "reference_period": "September",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POVERTY_RATE_URBAN",
+        "year": 2025,
+        "reference_period": "March",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "POVERTY_RATE_URBAN",
+        "year": 2025,
+        "reference_period": "September",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+        "year": 2025,
+        "reference_period": "August",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      },
+      {
+        "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+        "year": 2025,
+        "reference_period": "February",
+        "total_province_rows": 38,
+        "non_null_provinces": 38,
+        "missing_or_na": 0
+      }
+    ]
+  }
+}
