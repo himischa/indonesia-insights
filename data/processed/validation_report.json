@@ -1,0 +1,126 @@
+{
+  "total_rows": 545,
+  "numeric_rows": 543,
+  "null_rows": 2,
+  "error_count": 0,
+  "warning_count": 2,
+  "errors": [],
+  "warnings": [
+    "POVERTY_RATE_RURAL (2025 March): 37/38 provinces have numeric values",
+    "POVERTY_RATE_RURAL (2025 September): 37/38 provinces have numeric values"
+  ],
+  "coverage": [
+    {
+      "indicator_code": "GRDP_GROWTH_ADHK",
+      "year": 2025,
+      "reference_period": "Annual",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POPULATION_DENSITY",
+      "year": 2025,
+      "reference_period": "June",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POPULATION_GROWTH_RATE",
+      "year": 2025,
+      "reference_period": "June",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POPULATION_SEX_RATIO",
+      "year": 2025,
+      "reference_period": "June",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POPULATION_SHARE_PCT",
+      "year": 2025,
+      "reference_period": "June",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POPULATION_THOUSAND",
+      "year": 2025,
+      "reference_period": "June",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POVERTY_RATE_RURAL",
+      "year": 2025,
+      "reference_period": "March",
+      "total_province_rows": 38,
+      "non_null_provinces": 37,
+      "missing_or_na": 1
+    },
+    {
+      "indicator_code": "POVERTY_RATE_RURAL",
+      "year": 2025,
+      "reference_period": "September",
+      "total_province_rows": 38,
+      "non_null_provinces": 37,
+      "missing_or_na": 1
+    },
+    {
+      "indicator_code": "POVERTY_RATE_TOTAL",
+      "year": 2025,
+      "reference_period": "March",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POVERTY_RATE_TOTAL",
+      "year": 2025,
+      "reference_period": "September",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POVERTY_RATE_URBAN",
+      "year": 2025,
+      "reference_period": "March",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "POVERTY_RATE_URBAN",
+      "year": 2025,
+      "reference_period": "September",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+      "year": 2025,
+      "reference_period": "August",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    },
+    {
+      "indicator_code": "UNEMPLOYMENT_RATE_TPT",
+      "year": 2025,
+      "reference_period": "February",
+      "total_province_rows": 38,
+      "non_null_provinces": 38,
+      "missing_or_na": 0
+    }
+  ]
+}
